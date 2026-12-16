@@ -1,1 +1,0 @@
-# aishu-birthday-website
